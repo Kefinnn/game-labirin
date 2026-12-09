@@ -1,0 +1,46 @@
+{
+  "generator": "Blender procedural original geometry; no downloaded models",
+  "blender_tested": "4.3.2",
+  "units": "meters",
+  "character_height": 1.845,
+  "character_feet_origin": true,
+  "clips_blender_frames": {
+    "Idle": [
+      1,
+      30
+    ],
+    "Walk": [
+      41,
+      65
+    ],
+    "Jump": [
+      76,
+      100
+    ]
+  },
+  "unity_clip_frames": {
+    "Idle": [
+      0,
+      29
+    ],
+    "Walk": [
+      40,
+      64
+    ],
+    "Jump": [
+      75,
+      99
+    ]
+  },
+  "files": [
+    "Character.fbx",
+    "Coin.fbx",
+    "FinishTile.fbx",
+    "Floor.fbx",
+    "GateDoor.fbx",
+    "GateFrame.fbx",
+    "Hurdle.fbx",
+    "StartTile.fbx",
+    "Wall.fbx"
+  ]
+}
